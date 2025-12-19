@@ -1,0 +1,5 @@
+print("Paisal Belajar MemProgram")
+print("Paisal Belajar MemProgram")
+print("Paisal Belajar MemProgram")
+print("Paisal Belajar MemProgram")
+print("Paisal Belajar MemProgram")
